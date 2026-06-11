@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Manajemen Data Mahasiswa</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Manajemen Data Mahasiswa</h1>
+
+  <div class="form-group">
+    <label>NIM</label>
+    <input type="text" id="nim" placeholder="Masukkan NIM">
+  </div>
+  <div class="form-group">
+    <label>Nama</label>
+    <input type="text" id="nama" placeholder="Masukkan Nama">
+  </div>
+  <div class="form-group">
+    <label>Jurusan</label>
+    <input type="text" id="jurusan" placeholder="Masukkan Jurusan">
+  </div>
+  <div class="form-group">
+    <label>Semester</label>
+    <input type="number" id="semester" placeholder="Masukkan Semester">
+  </div>
+
+  <button onclick="tambahMahasiswa()">Tambah Data</button>
+  <button onclick="updateMahasiswa()" id="btnUpdate" style="display:none; background:#ff9800;">Update Data</button>
+  <button onclick="batalEdit()" id="btnBatal" style="display:none; background:#9e9e9e;">Batal</button>
+
+  <table>
+    <thead>
+      <tr>
+        <th>No</th>
+        <th>NIM</th>
+        <th>Nama</th>
+        <th>Jurusan</th>
+        <th>Semester</th>
+        <th>Aksi</th>
+      </tr>
+    </thead>
+    <tbody id="tabelMahasiswa"></tbody>
+  </table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
